@@ -18,7 +18,7 @@
 
 ##  Skills
 ### Programming
-- **Languages:** Java, C++  
+- **Languages:** Java, C++, Python 
 - **Tools:** Spring Boot, Git, Linux
 
 ### Languages
@@ -31,12 +31,13 @@
 
 | Project | Description | Technologies | Link |
 |---------|-------------|--------------|------|
+| **market_app** | Microservices coffee shop platform (API Gateway, Auth, User services with JWT/RBAC, Docker deployment) | Java, Spring Boot, PostgreSQL, JUnit, Docker | [GitHub](https://github.com/DmitriyNikitenko/market_app) |
 | **economic-analysis-app** | Regional economic activity analysis from OSM data | Python, DuckDB, PyTest, Docker | [GitHub](https://github.com/DmitriyNikitenko/economic-analysis-app) / [Demo](https://dmitriynikitenko.github.io/economic-analysis-app/) |
 | **Numerical-library** | Library for linear algebra, differential and nonlinear equations and numerical integration. | Python, NumPy, PyTest | [GitHub](https://github.com/DmitriyNikitenko/numerical-library) |
-| **BigInteger** |Created a library for working with large numbers.| C++, CMake, OOP,Unit tests| [GitHub](https://github.com/DmitriuAndreevich/BigInteger) | 
-| **Containers** |Tutorial code for most STL containers, including iterators and fundamental algorithms | C++, Make, OOP, Fundamental algorithms, Working with STL,Unit tests | [GitHub](https://github.com/DmitriuAndreevich/Containers) | 
 | **Arcanoid** | Mini-game written using SFML 3.0 framework | C++, OOP, SFML 3.0 | [GitHub](https://github.com/DmitriuAndreevich/Arcanoid) | 
 | **DateTime Library** | Library for working with dates and times | C++17, OOP, Unit tests | [GitHub](https://github.com/DmitriyNikitenko/DateTime-Library) |
+| **BigInteger** |Created a library for working with large numbers.| C++, CMake, OOP,Unit tests| [GitHub](https://github.com/DmitriuAndreevich/BigInteger) | 
+| **Containers** |Tutorial code for most STL containers, including iterators and fundamental algorithms | C++, Make, OOP, Fundamental algorithms, Working with STL,Unit tests | [GitHub](https://github.com/DmitriuAndreevich/Containers) | 
 | **MatrixLab** | Library for working with matrices | C++, OOP | [GitHub](https://github.com/DmitriyNikitenko/MatrixLab) |
 
 <div align="center">
